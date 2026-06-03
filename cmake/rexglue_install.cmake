@@ -12,7 +12,7 @@ set_target_properties(rexcodegen PROPERTIES EXPORT_NAME codegen)
 
 set(REXGLUE_INSTALL_TARGETS
     rexruntime
-    disruptorplus renderdoc simde tomlplusplus
+    disruptorplus renderdoc simde tomlplusplus stb_image  # INTERFACE (header-only)
     aes128 mspack o1heap disasm xxhash
     libavcodec libavutil
     rexglue
